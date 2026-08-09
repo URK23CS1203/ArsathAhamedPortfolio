@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arsath Ahamed N — Portfolio | Full Stack Developer</title>
+    <meta name="description" content="Portfolio of Arsath Ahamed N, a Full Stack Developer and AI/ML Enthusiast. Building practical software projects across web development, healthcare technology, AI, and blockchain.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Effects -->
+    <canvas id="particles-canvas"></canvas>
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+    <div class="bg-glow glow-3"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Arsath <span>Ahamed</span></a>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content reveal">
+            <h1 class="greeting">Hi, I'm <span class="gradient-text">Arsath Ahamed N</span></h1>
+            <h2 class="typewriter-container">A <span id="typewriter" class="typewriter-text"></span><span class="cursor">|</span></h2>
+            <p class="headline">Computer Science Engineering Student | Java & Full Stack Developer | AI/ML & Emerging Technology Enthusiast</p>
+            <p class="intro-text">I have a strong foundation in Java, Python, and C++, along with web technologies like HTML, CSS, and JavaScript, and frameworks such as React, Node.js, and Express.js. I build practical software projects while continuously improving my problem-solving skills.</p>
+            
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="Arsath_Resume.pdf" class="btn btn-outline" download>Download Resume</a>
+                <a href="#contact" class="btn btn-primary-alt">Contact Me</a>
+            </div>
+
+            <div class="social-icons">
+                <a href="https://github.com/Urk23cs1203" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/arsathahamed05" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ahamedarsath934@gmail.com" target="_blank" rel="noopener noreferrer"><i class="fas fa-envelope"></i></a>
+                <a href="https://wa.me/919360530723" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        
+        <div class="hero-image-container reveal">
+            <div class="image-wrapper">
+                <img src="IMG_1959.jpg.jpeg" alt="Arsath Ahamed N" class="profile-img">
+                <div class="glowing-border"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="section-header reveal">
+            <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        </div>
+        
+        <div class="about-container">
+            <div class="about-image reveal tilt-card">
+                <div class="glass-card">
+                    <img src="IMG_1959.jpg.jpeg" alt="Arsath Ahamed N">
+                </div>
+            </div>
+            
+            <div class="about-content reveal delay-1">
+                <div class="glass-card">
+                    <p>I'm an innovative and solution-driven Computer Science Engineering student at Karunya Institute of Technology and Sciences. I have a strong foundation in Java, Python, and C++, along with web technologies like HTML, CSS, and JavaScript, and frameworks such as React, Node.js, and Express.js. I'm also familiar with databases like MySQL and MongoDB, and I practice data structures and algorithms regularly to sharpen my problem-solving skills.</p>
+                    <p>I wasn't born knowing Java or any of these technologies. I've struggled to achieve these milestones, and it took real effort and consistent practice to learn each of these skills. That journey has taught me patience and a genuine love for continuous learning.</p>
+                    <p>I believe security shouldn't just solve today's problems — it should anticipate tomorrow's. That's what led me to build Quantum EHR, an Electronic Health Record system secured with quantum-safe cryptography, designed to protect patient data against future quantum computing threats.</p>
+                    <p>Outside academics, I'm into fitness — it's taught me discipline and time management, and given me a genuine interest in how the body manages energy, calories, and fat.</p>
+                    
+                    <div class="objective">
+                        <h3><i class="fas fa-bullseye"></i> Career Objective</h3>
+                        <p>To start as a software engineer at a reputed organization, learn from experienced professionals, and eventually grow into a role where I lead impactful projects.</p>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <h3 class="counter" data-target="10">0</h3><span>+</span>
+                            <p>Projects</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3 class="counter" data-target="18">0</h3>
+                            <p>Certifications</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3 class="counter" data-target="2">0</h3>
+                            <p>Hackathons</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3 class="counter" data-target="5">0</h3><span>+</span>
+                            <p>Tech Domains</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding">
+        <div class="section-header reveal">
+            <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+        </div>
+        
+        <div class="skills-container reveal">
+            <!-- Languages -->
+            <div class="skill-category glass-card tilt-card">
+                <h3><i class="fas fa-code"></i> Languages</h3>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Java</span><span>75%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="75%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Python</span><span>70%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="70%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>JavaScript</span><span>70%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="70%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>C</span><span>50%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="50%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>C++</span><span>50%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="50%"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Frontend -->
+            <div class="skill-category glass-card tilt-card">
+                <h3><i class="fas fa-laptop-code"></i> Frontend</h3>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <div class="skill-info"><span>HTML</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>CSS</span><span>75%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="75%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>React</span><span>65%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="65%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>jQuery</span><span>45%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="45%"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Backend -->
+            <div class="skill-category glass-card tilt-card">
+                <h3><i class="fas fa-server"></i> Backend</h3>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Node.js</span><span>65%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="65%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Express</span><span>65%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="65%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>FastAPI</span><span>45%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="45%"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Databases -->
+            <div class="skill-category glass-card tilt-card">
+                <h3><i class="fas fa-database"></i> Databases</h3>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <div class="skill-info"><span>MySQL</span><span>70%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="70%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>SQL</span><span>70%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="70%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>MongoDB</span><span>65%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="65%"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI/Data & ML -->
+            <div class="skill-category glass-card tilt-card">
+                <h3><i class="fas fa-brain"></i> AI, Data & ML</h3>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Pandas</span><span>65%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="65%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>NumPy</span><span>60%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="60%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Matplotlib</span><span>55%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="55%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Scikit-learn</span><span>50%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="50%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Seaborn</span><span>45%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="45%"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blockchain -->
+            <div class="skill-category glass-card tilt-card">
+                <h3><i class="fab fa-ethereum"></i> Blockchain</h3>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Ethereum</span><span>40%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="40%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Solidity</span><span>40%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="40%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Hyperledger Fabric</span><span>35%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="35%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>IPFS</span><span>35%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="35%"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools -->
+            <div class="skill-category glass-card tilt-card" style="grid-column: 1 / -1; max-width: 600px; margin: 0 auto;">
+                <h3><i class="fas fa-tools"></i> Tools & Platforms</h3>
+                <div class="skill-list">
+                    <div class="skill-item">
+                        <div class="skill-info"><span>VS Code</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>GitHub</span><span>70%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="70%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Git</span><span>60%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="60%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Postman</span><span>55%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="55%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Figma</span><span>40%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="40%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info"><span>Docker</span><span>35%</span></div>
+                        <div class="progress-bar"><div class="progress" data-width="35%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding">
+        <div class="section-header reveal">
+            <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        </div>
+        
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card glass-card tilt-card reveal">
+                <div class="project-border"></div>
+                <div class="project-header">
+                    <i class="fas fa-chart-line project-icon"></i>
+                    <span class="status-badge">Project</span>
+                </div>
+                <h3>CRM Machine Tracking System</h3>
+                <p>Full-stack machine-tracking dashboard using React, Node.js and MongoDB. Designed frontend, backend and database integration for monitoring machine distribution.</p>
+                <div class="tech-tags">
+                    <span>React</span>
+                    <span>Node.js</span>
+                    <span>MongoDB</span>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card glass-card tilt-card reveal delay-1">
+                <div class="project-border"></div>
+                <div class="project-header">
+                    <i class="fas fa-shield-alt project-icon"></i>
+                    <span class="status-badge prototype">Prototype</span>
+                </div>
+                <h3>SafeGuard — Women Safety System</h3>
+                <p>Low-cost safety system with evidence capture and emergency alerts. Integrates camera, microphone, geolocation and Telegram Bot API.</p>
+                <div class="tech-tags">
+                    <span>ESP32-CAM</span>
+                    <span>Web APIs</span>
+                    <span>Telegram</span>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card glass-card tilt-card reveal delay-2">
+                <div class="project-border"></div>
+                <div class="project-header">
+                    <i class="fas fa-heartbeat project-icon"></i>
+                    <span class="status-badge prototype">Prototype</span>
+                </div>
+                <h3>Personal Health Care Assistant</h3>
+                <p>AI-assisted healthcare app using Python, FastAPI, JavaScript with OpenAI GPT-4o and ScaleDown API for intelligent symptom checking.</p>
+                <div class="tech-tags">
+                    <span>Python</span>
+                    <span>FastAPI</span>
+                    <span>OpenAI</span>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card glass-card tilt-card reveal">
+                <div class="project-border"></div>
+                <div class="project-header">
+                    <i class="fas fa-shield-virus project-icon"></i>
+                    <span class="status-badge prototype">Prototype</span>
+                </div>
+                <h3>Post-Quantum Secure EHR System</h3>
+                <p>Developed a post-quantum secure Electronic Health Record system to safeguard sensitive patient data against classical and future quantum computing threats. Integrated IPFS for decentralized storage and XMSS digital signatures via QRL.</p>
+                <div class="tech-tags">
+                    <span>React.js</span>
+                    <span>Node.js</span>
+                    <span>IPFS</span>
+                    <span>QRL</span>
+                    <span>XMSS</span>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="project-card glass-card tilt-card reveal delay-1">
+                <div class="project-border"></div>
+                <div class="project-header">
+                    <i class="fas fa-laptop-medical project-icon"></i>
+                    <span class="status-badge hackathon">Hackathon</span>
+                </div>
+                <h3>ASHA EHR App — MedMasters</h3>
+                <p>Offline-first Electronic Health Record for ASHA workers. Developed as part of Smart India Hackathon (Team MedMasters, K25058).</p>
+                <div class="tech-tags">
+                    <span>Healthcare</span>
+                    <span>Offline-first</span>
+                    <span>SIH</span>
+                </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="project-card glass-card tilt-card reveal delay-2">
+                <div class="project-border"></div>
+                <div class="project-header">
+                    <i class="fab fa-ethereum project-icon"></i>
+                    <span class="status-badge prototype">Prototype</span>
+                </div>
+                <h3>Blockchain Cold Storage Monitoring</h3>
+                <p>Blockchain-based cold-chain monitoring recording temperature violations immutably using Ethereum and Hyperledger.</p>
+                <div class="tech-tags">
+                    <span>Ethereum</span>
+                    <span>Solidity</span>
+                    <span>Hardhat</span>
+                </div>
+            </div>
+
+            <!-- Project 7 -->
+            <div class="project-card glass-card tilt-card reveal">
+                <div class="project-border"></div>
+                <div class="project-header">
+                    <i class="fas fa-chart-bar project-icon"></i>
+                    <span class="status-badge completed">Completed</span>
+                </div>
+                <h3>Diabetes Prediction & Sales Regression</h3>
+                <p>Built a Logistic Regression classifier to predict diabetes on the Pima Indians dataset and a Multiple Linear Regression model for advertising sales forecasting. Evaluated with confusion matrix, R², MAE, MSE, and RMSE.</p>
+                <div class="tech-tags">
+                    <span>Python</span>
+                    <span>Pandas</span>
+                    <span>Scikit-learn</span>
+                    <span>Matplotlib</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-header reveal" style="margin-top: 5rem;">
+            <h3 class="subsection-title">Additional <span class="gradient-text">Work</span></h3>
+        </div>
+        
+        <div class="additional-projects reveal">
+            <div class="small-project-card glass-card">
+                <div class="header">
+                    <h4>Chartered Accountant (CA) Hub</h4>
+                    <span class="status-badge completed">Completed</span>
+                </div>
+                <p>Interactive CA knowledge platform with 8 specialization domains, career roadmap, quiz, and service recommender.</p>
+            </div>
+            <div class="small-project-card glass-card">
+                <div class="header">
+                    <h4>Student Performance Analytics</h4>
+                    <span class="status-badge academic">Academic</span>
+                </div>
+                <p>Data analysis using Python, Pandas, and Matplotlib.</p>
+            </div>
+            <div class="small-project-card glass-card">
+                <div class="header">
+                    <h4>Bank Account Management</h4>
+                    <span class="status-badge academic">Academic</span>
+                </div>
+                <p>Robust backend modeling using Java Object-Oriented Programming.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Hackathons (Timeline style) -->
+    <section id="experience-hackathons" class="section-padding">
+        <div class="timeline-wrapper">
+            <div class="timeline-column reveal">
+                <h2 class="section-title" style="margin-bottom: 2rem;">Experience</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="date">June–July 2024</span>
+                            <h3>Artificial Intelligence Intern — EdiGlobe</h3>
+                            <p>Completed a 2-month AI internship gaining hands-on experience in Python and machine learning-based data analysis. Performed EDA and visualization on the IMDb Movie dataset. Built Logistic and Linear Regression models.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="date">June–August 2025</span>
+                            <h3>Cisco AICTE Virtual Internship Program 2025</h3>
+                            <p>Virtual Internship in Networking. Completed at Karunya Institute of Technology and Sciences.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="date">Academic Year 2025-2026</span>
+                            <h3>Internship SIP2912</h3>
+                            <p>Practical application of software development methodologies in an academic setting.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="timeline-column reveal delay-1">
+                <h2 class="section-title" style="margin-bottom: 2rem;">Hackathons</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="date">2025</span>
+                            <h3>Smart India Hackathon 2025</h3>
+                            <p><strong>Project:</strong> ASHA EHR APP</p>
+                            <p><strong>Team:</strong> MedMasters (K25058)</p>
+                            <p><strong>Problem Statement:</strong> SIH25219</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="date">Recent</span>
+                            <h3>College Google Hackathon</h3>
+                            <p>Participation in campus-wide Google hackathon focusing on innovative web technologies.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section-padding">
+        <div class="section-header reveal">
+            <h2 class="section-title">Education <span class="gradient-text">Journey</span></h2>
+        </div>
+        <div class="education-timeline reveal">
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot glow"></div>
+                    <div class="timeline-content glass-card tilt-card">
+                        <span class="date">2023 – 2027 (Expected)</span>
+                        <h3>B.Tech in Computer Science and Engineering</h3>
+                        <h4>Karunya Institute of Technology and Sciences</h4>
+                        <p>Coimbatore, Tamil Nadu — Focusing on software development, full-stack technologies, AI, and emerging domains.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card tilt-card">
+                        <span class="date">6th – 12th Standard</span>
+                        <h3>Higher Secondary Education</h3>
+                        <h4>Ameer Sulthan Academy School</h4>
+                        <p>Thondi, Tamil Nadu — Strong foundation in mathematics and sciences.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section-padding">
+        <div class="section-header reveal">
+            <h2 class="section-title">Professional <span class="gradient-text">Certifications</span></h2>
+            <p style="text-align: center; color: var(--text-secondary); margin-top: 1rem;">18 Certifications from leading technology providers</p>
+        </div>
+        
+        <div class="cert-grid reveal">
+            <!-- Cert 1 -->
+            <div class="cert-card glass-card" onclick="openModal('1755194140198.jpg', 'CLA: Programming Essentials in C')">
+                <div class="cert-img-wrapper"><img src="1755194140198.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>CLA: Programming Essentials in C</h4>
+                    <span>Cisco | Nov 2023</span>
+                </div>
+            </div>
+            <!-- Cert 2 -->
+            <div class="cert-card glass-card" onclick="openModal('1755236668661.jpg', 'PCAP: Programming Essentials in Python')">
+                <div class="cert-img-wrapper"><img src="1755236668661.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>PCAP: Programming Essentials in Python</h4>
+                    <span>Cisco | Mar 2024</span>
+                </div>
+            </div>
+            <!-- Cert 3 -->
+            <div class="cert-card glass-card" onclick="openModal('1755236833983.jpg', 'Introduction to IoT and Digital Transformation')">
+                <div class="cert-img-wrapper"><img src="1755236833983.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>Introduction to IoT & Digital Transformation</h4>
+                    <span>Cisco | Sep 2024</span>
+                </div>
+            </div>
+            <!-- Cert 4 -->
+            <div class="cert-card glass-card" onclick="openModal('1755237083374.jpg', 'Operating Systems Basics')">
+                <div class="cert-img-wrapper"><img src="1755237083374.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>Operating Systems Basics</h4>
+                    <span>Cisco | Dec 2024</span>
+                </div>
+            </div>
+            <!-- Cert 5 -->
+            <div class="cert-card glass-card" onclick="openModal('1755237232113.jpg', 'CCNA: Introduction to Networks')">
+                <div class="cert-img-wrapper"><img src="1755237232113.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>CCNA: Introduction to Networks</h4>
+                    <span>Cisco/Karunya | Apr 2025</span>
+                </div>
+            </div>
+            <!-- Cert 6 -->
+            <div class="cert-card glass-card" onclick="openModal('1755237303963.jpg', 'CCNA: Switching, Routing, and Wireless Essentials')">
+                <div class="cert-img-wrapper"><img src="1755237303963.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>CCNA: Switching, Routing, and Wireless</h4>
+                    <span>Cisco/Karunya | Apr 2025</span>
+                </div>
+            </div>
+            <!-- Cert 7 -->
+            <div class="cert-card glass-card" onclick="openModal('1755237413628.jpg', 'HTML Essentials')">
+                <div class="cert-img-wrapper"><img src="1755237413628.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>HTML Essentials</h4>
+                    <span>Cisco/JS Institute | Jul 2025</span>
+                </div>
+            </div>
+            <!-- Cert 8 -->
+            <div class="cert-card glass-card" onclick="openModal('1755237477264.jpg', 'CSS Essentials')">
+                <div class="cert-img-wrapper"><img src="1755237477264.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>CSS Essentials</h4>
+                    <span>Cisco/JS Institute | Jul 2025</span>
+                </div>
+            </div>
+            <!-- Cert 9 -->
+            <div class="cert-card glass-card" onclick="openModal('1755237632878.jpg', 'Networking Essentials')">
+                <div class="cert-img-wrapper"><img src="1755237632878.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>Networking Essentials</h4>
+                    <span>Cisco/Karunya | Aug 2025</span>
+                </div>
+            </div>
+            <!-- Cert 10 -->
+            <div class="cert-card glass-card" onclick="openModal('1757762070225.jpg', 'JavaScript Essentials 1')">
+                <div class="cert-img-wrapper"><img src="1757762070225.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>JavaScript Essentials 1</h4>
+                    <span>Cisco/JS Institute | Sep 2025</span>
+                </div>
+            </div>
+            <!-- Cert 11 -->
+            <div class="cert-card glass-card" onclick="openModal('1758356186454.jpg', 'Microsoft Azure Data Fundamentals')">
+                <div class="cert-img-wrapper"><img src="1758356186454.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>Microsoft Azure Data Fundamentals</h4>
+                    <span>Microsoft | Aug 2025</span>
+                </div>
+            </div>
+            <!-- Cert 12 -->
+            <div class="cert-card glass-card" onclick="openModal('1760717263713.jpg', 'Data Analytics Essentials')">
+                <div class="cert-img-wrapper"><img src="1760717263713.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>Data Analytics Essentials</h4>
+                    <span>Cisco | Oct 2025</span>
+                </div>
+            </div>
+            <!-- Cert 13 -->
+            <div class="cert-card glass-card" onclick="openModal('1761303431007.jpg', 'Cisco AICTE Virtual Internship Program 2025')">
+                <div class="cert-img-wrapper"><img src="1761303431007.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>Cisco AICTE Virtual Internship Program</h4>
+                    <span>Cisco | Jun-Aug 2025</span>
+                </div>
+            </div>
+            <!-- Cert 14 -->
+            <div class="cert-card glass-card" onclick="openModal('1772042608970.jpg', 'AWS Cloud Practitioner Essentials')">
+                <div class="cert-img-wrapper"><img src="1772042608970.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>AWS Cloud Practitioner Essentials</h4>
+                    <span>AWS | Feb 2026</span>
+                </div>
+            </div>
+            <!-- Cert 15 -->
+            <div class="cert-card glass-card" onclick="openModal('1774168636676.jpg', 'IBM Quantum Business Foundations')">
+                <div class="cert-img-wrapper"><img src="1774168636676.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>IBM Quantum Business Foundations</h4>
+                    <span>IBM | Mar 2026</span>
+                </div>
+            </div>
+            <!-- Cert 16 -->
+            <div class="cert-card glass-card" onclick="openModal('1774710078411.jpg', 'Cybersecurity Essentials')">
+                <div class="cert-img-wrapper"><img src="1774710078411.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>Cybersecurity Essentials</h4>
+                    <span>Cisco/Karunya | Mar 2026</span>
+                </div>
+            </div>
+            <!-- Cert 17 -->
+            <div class="cert-card glass-card" onclick="openModal('1775048686040.jpg', 'Microsoft Azure Fundamentals')">
+                <div class="cert-img-wrapper"><img src="1775048686040.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>Microsoft Azure Fundamentals</h4>
+                    <span>Microsoft | Apr 2026</span>
+                </div>
+            </div>
+            <!-- Cert 18 -->
+            <div class="cert-card glass-card" onclick="openModal('1783958479764.jpg', 'Introduction to Modern AI')">
+                <div class="cert-img-wrapper"><img src="1783958479764.jpg" alt="Cert" loading="lazy"></div>
+                <div class="cert-info">
+                    <h4>Introduction to Modern AI</h4>
+                    <span>Cisco | Jul 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificate Modal -->
+    <div id="certModal" class="modal">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImg">
+        <div id="modalCaption"></div>
+    </div>
+
+    <!-- Research & Achievements -->
+    <section id="research-achievements" class="section-padding">
+        <div class="ra-wrapper">
+            <!-- Research -->
+            <div class="ra-column reveal">
+                <h2 class="section-title">Research <span class="gradient-text">Interests</span></h2>
+                <div class="research-cards">
+                    <div class="research-card glass-card tilt-card">
+                        <div class="r-border"></div>
+                        <h4>Cross-Domain Deepfake Audio Forensics</h4>
+                        <p>AI/Digital Forensics with Explainability focus.</p>
+                    </div>
+                    <div class="research-card glass-card tilt-card">
+                        <div class="r-border"></div>
+                        <h4>CausalComorbid-Net</h4>
+                        <p>Causal Multi-Disease Progression Graphs for AI in Healthcare.</p>
+                    </div>
+                    <div class="research-card glass-card tilt-card">
+                        <div class="r-border"></div>
+                        <h4>Smart Pill-Response Checker</h4>
+                        <p>Integrating Healthcare and modern AI for personalized safety.</p>
+                    </div>
+                    <div class="research-card glass-card tilt-card">
+                        <div class="r-border"></div>
+                        <h4>Quantum Research Concepts</h4>
+                        <p>Multi-Disease Prediction, Intrusion Detection, and Smart Grid Optimization.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Achievements -->
+            <div class="ra-column reveal delay-1">
+                <h2 class="section-title">Key <span class="gradient-text">Achievements</span></h2>
+                <div class="achievements-list glass-card">
+                    <ul>
+                        <li><i class="fas fa-trophy"></i> <strong>Smart India Hackathon</strong> Participation (Team MedMasters)</li>
+                        <li><i class="fas fa-certificate"></i> <strong>18 Professional Certifications</strong> from Cisco, Microsoft, AWS, IBM</li>
+                        <li><i class="fas fa-code"></i> <strong>Solved 100+ problems on LeetCode</strong>, strengthening DSA and problem-solving skills</li>
+                        <li><i class="fas fa-network-wired"></i> <strong>Cisco AICTE</strong> Virtual Internship Completion</li>
+                        <li><i class="fas fa-briefcase"></i> <strong>AI Internship at EdiGlobe</strong> — hands-on ML and data analysis</li>
+                        <li><i class="fas fa-layer-group"></i> <strong>Multi-domain Technical Projects</strong> spanning Healthcare, AI, Blockchain, and Full Stack</li>
+                        <li><i class="fas fa-java"></i> <strong>Java Collections Framework</strong> — strong working knowledge for efficient code</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="section-header reveal">
+            <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+        </div>
+        
+        <div class="contact-container reveal">
+            <div class="contact-info">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ahamedarsath934@gmail.com" target="_blank" rel="noopener noreferrer" class="contact-card glass-card tilt-card">
+                    <div class="icon-circle"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <h3>Email</h3>
+                        <p>ahamedarsath934@gmail.com</p>
+                    </div>
+                </a>
+                
+                <a href="https://wa.me/919360530723" target="_blank" rel="noopener noreferrer" class="contact-card glass-card tilt-card">
+                    <div class="icon-circle"><i class="fab fa-whatsapp"></i></div>
+                    <div>
+                        <h3>WhatsApp</h3>
+                        <p>+91 9360530723</p>
+                    </div>
+                </a>
+
+                <a href="tel:+919360530723" class="contact-card glass-card tilt-card">
+                    <div class="icon-circle"><i class="fas fa-phone"></i></div>
+                    <div>
+                        <h3>Phone</h3>
+                        <p>+91 9360530723</p>
+                    </div>
+                </a>
+                
+                <a href="https://linkedin.com/in/arsathahamed05" target="_blank" rel="noopener noreferrer" class="contact-card glass-card tilt-card">
+                    <div class="icon-circle"><i class="fab fa-linkedin-in"></i></div>
+                    <div>
+                        <h3>LinkedIn</h3>
+                        <p>linkedin.com/in/arsathahamed05</p>
+                    </div>
+                </a>
+                
+                <a href="https://github.com/Urk23cs1203" target="_blank" rel="noopener noreferrer" class="contact-card glass-card tilt-card">
+                    <div class="icon-circle"><i class="fab fa-github"></i></div>
+                    <div>
+                        <h3>GitHub</h3>
+                        <p>github.com/Urk23cs1203</p>
+                    </div>
+                </a>
+
+                <div class="contact-card glass-card tilt-card">
+                    <div class="icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <h3>Location</h3>
+                        <p>Tamil Nadu, India</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form glass-card">
+                <h3>Send a Message</h3>
+                <form id="form" onsubmit="event.preventDefault(); alert('Thank you for reaching out! Form submission is decorative in this demo.');">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content glass-card">
+            <div class="footer-logo">Arsath <span>Ahamed</span></div>
+            <div class="footer-socials">
+                <a href="https://github.com/Urk23cs1203" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/arsathahamed05" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ahamedarsath934@gmail.com" target="_blank" rel="noopener noreferrer"><i class="fas fa-envelope"></i></a>
+                <a href="https://wa.me/919360530723" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#certifications">Certificates</a>
+            </div>
+            <p class="copyright">© 2026 Arsath Ahamed N. All rights reserved.</p>
+            <p class="made-with">Designed & Built with ❤️</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#home" id="back-to-top" class="glass-card"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Custom Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
